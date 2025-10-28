@@ -1,0 +1,9 @@
+# Ignore Word documents
+*.docx
+~$*
+
+# Ignore specific text notes
+Git Concepts.txt
+
+# Ignore entire folder
+Directorio_Ignore/

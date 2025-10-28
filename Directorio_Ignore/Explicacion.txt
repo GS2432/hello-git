@@ -1,0 +1,12 @@
+Se crea este directorio (carpeta) como prueba para utilizar el 
+.gitignore. 
+Los pasos de cómo se hace el '.gitignore' es creando un archivo/fichero
+en el que se agrega en dicho archivo el nombre del directorio que deseamos
+ignorar para que así no lo esté mostrando el nombre del archivo que no nos interesa
+cada vez que solicitamos el status.
+La manera en cómo se debe de agregar a nivel sintaxis el archivo dentro del gitignore
+es de la siguiente manera: **/. <nombre del directorio>
+
+Ej: **/.Directorio_Ignore
+
+The .gitignore file in Git specifies intentionally untracked files and directories that Git should ignore. This prevents these files from being added to the repository, even if they are present in the working directory. Files already tracked by Git are not affected by .gitignore rules; to stop tracking a file, it must be removed from the repository using git rm --cached
